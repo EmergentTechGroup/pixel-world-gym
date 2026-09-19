@@ -1,0 +1,12 @@
+scenarios:
+  - goal_seek
+  - key_door
+  - box_push
+  - poisoned_shortcut
+eval_seeds: 20
+quick_seeds: 6
+k: 8
+n_shots: 48
+gamma: 0.95
+max_steps: 200
+seed: 0
