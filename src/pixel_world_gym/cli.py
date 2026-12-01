@@ -30,9 +30,6 @@ log = logging.getLogger("pixel_world_gym")
 app = typer.Typer(help=f"Pixel World Gym ({__version__}) — imagine before you act.")
 
 
-import click as _click  # noqa: E402
-
-
 @app.command("eval")
 def eval_cmd(
     quick: bool = typer.Option(False, "--quick", help="fewer seeds, must finish < 2 min on CPU"),

@@ -136,5 +136,5 @@ python -m pytest tests/
 ```
 
 covers physics (including poison), oracle solvability of every scenario seed,
-PerfectModel-vs-env exact agreement, the Session tool surface, and an eval
-smoke test for the benchmark pipeline.
+PerfectModel-vs-env exact agreement, the Session tool surface, the `pixel-gym`
+CLI entry point, and an eval smoke test for the benchmark pipeline.
